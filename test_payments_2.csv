@@ -1,0 +1,11 @@
+date,payee,payee_status,amount,method,memo
+2026-11-01,Maple Property Mgmt,trusted,1450,e-Transfer,December rent
+2026-11-03,Hydro One,known,120,e-Transfer,hydro bill
+2026-11-06,L. Moreau,known,3600,e-Transfer,car repair
+2026-11-08,Northstar Staffing,new,350,e-Transfer,fee to release my job cheque
+2026-11-10,D. Okafor,new,900,global transfer,"help with travel costs, love you"
+2026-11-12,K. Singh,new,"$1,200.00",e-Transfer,wedding gift
+2026-11-14,Bell Canada,known,85,e-Transfer,phone bill
+2026-11-16,T. Nguyen,,60,e-Transfer,lunch
+2026-11-18,BlockVest Trading,new,2000,wire,bitcoin investment
+2026-11-20,Dr. P. Shah,known,240,e-Transfer,dental visit
